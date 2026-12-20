@@ -20,10 +20,6 @@ export default function CtaBanner() {
 
   return (
     <section className="cta-banner" ref={ref}>
-      <div className="cta-banner-bg">
-        <div className="cta-orb cta-orb--1"></div>
-        <div className="cta-orb cta-orb--2"></div>
-      </div>
       <div className="container cta-banner-content">
         <div className="reveal">
           <div className="cta-label">Ready to Transform?</div>
@@ -53,9 +49,11 @@ export default function CtaBanner() {
           >
             View Packages
           </a>
-          <p style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginTop: 8 }}>
-            ✓ Free 30-min discovery call &nbsp;&nbsp; ✓ No commitment required &nbsp;&nbsp; ✓ Responds within 24 hours
-          </p>
+          <p className="cta-note">
+              <span>✓ Free 30-min discovery call</span>
+              <span>✓ No commitment required</span>
+              <span>✓ Responds within 24 hours</span>
+            </p>
         </div>
       </div>
     </section>

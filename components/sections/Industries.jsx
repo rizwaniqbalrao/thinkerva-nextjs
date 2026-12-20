@@ -1,13 +1,14 @@
 'use client';
+import { AirplaneTilt, Bank, Car, Factory, Heartbeat, Vault } from '@phosphor-icons/react/dist/ssr';
 import { useEffect, useRef } from 'react';
 
 const industries = [
-  { icon: '🏛', title: 'Government & Public Sector', desc: 'National digital transformation, e-governance platforms, smart infrastructure, and public sector AI integration at scale.' },
-  { icon: '✈', title: 'Aviation & Aerospace', desc: 'Avionics systems, DO-178C certification, embedded flight software, MRO digitisation, and aerospace supply chain technology.' },
-  { icon: '🚗', title: 'Automotive & Mobility', desc: 'ADAS systems, ECU software development, ISO 26262 safety, connected vehicles, and autonomous mobility platforms.' },
-  { icon: '🏦', title: 'FinTech & Banking', desc: 'Digital banking infrastructure, payment systems architecture, open banking APIs, RegTech, and financial AI solutions.' },
-  { icon: '🏥', title: 'Healthcare & MedTech', desc: 'Health information systems, medical AI diagnostics, digital health platforms, and patient data infrastructure.' },
-  { icon: '🏭', title: 'Manufacturing & Industry 4.0', desc: 'Smart factory solutions, industrial IoT, predictive maintenance, quality automation, and Industry 4.0 transformation.' },
+  { icon: <Bank />, title: 'Government & Public Sector', desc: 'National digital transformation, e-governance platforms, smart infrastructure, and public sector AI integration at scale.' },
+  { icon: <AirplaneTilt />, title: 'Aviation & Aerospace', desc: 'Avionics systems, DO-178C certification, embedded flight software, MRO digitisation, and aerospace supply chain technology.' },
+  { icon: <Car />, title: 'Automotive & Mobility', desc: 'ADAS systems, ECU software development, ISO 26262 safety, connected vehicles, and autonomous mobility platforms.' },
+  { icon: <Vault />, title: 'FinTech & Banking', desc: 'Digital banking infrastructure, payment systems architecture, open banking APIs, RegTech, and financial AI solutions.' },
+  { icon: <Heartbeat />, title: 'Healthcare & MedTech', desc: 'Health information systems, medical AI diagnostics, digital health platforms, and patient data infrastructure.' },
+  { icon: <Factory />, title: 'Manufacturing & Industry 4.0', desc: 'Smart factory solutions, industrial IoT, predictive maintenance, quality automation, and Industry 4.0 transformation.' },
 ];
 
 export default function Industries() {
@@ -26,24 +27,6 @@ export default function Industries() {
     }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
     ref.current.querySelectorAll('.reveal').forEach(el => io.observe(el));
     return () => io.disconnect();
-  }, []);
-
-  useEffect(() => {
-    if (window.innerWidth < 900) return;
-    const cards = document.querySelectorAll('.industry-card');
-    cards.forEach(card => {
-      const onMove = (e) => {
-        const rect = card.getBoundingClientRect();
-        const dx = (e.clientX - rect.left - rect.width / 2) / (rect.width / 2);
-        const dy = (e.clientY - rect.top - rect.height / 2) / (rect.height / 2);
-        card.style.transform = `translateY(-6px) rotateX(${-dy * 5}deg) rotateY(${dx * 5}deg)`;
-      };
-      const onLeave = () => { card.style.transform = ''; };
-      card.addEventListener('mousemove', onMove, { passive: true });
-      card.addEventListener('mouseleave', onLeave);
-      card._clean = () => { card.removeEventListener('mousemove', onMove); card.removeEventListener('mouseleave', onLeave); };
-    });
-    return () => cards.forEach(c => c._clean?.());
   }, []);
 
   return (

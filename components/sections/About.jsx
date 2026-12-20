@@ -1,4 +1,5 @@
 'use client';
+import { AirplaneTilt, GraduationCap, Robot, Trophy } from '@phosphor-icons/react/dist/ssr';
 import { useEffect, useRef } from 'react';
 
 function useReveal() {
@@ -40,10 +41,10 @@ export default function About() {
             </div>
             <div className="about-credentials">
               {[
-                { icon: '🎓', title: 'Doctoral Engineer', sub: 'PhD-Level Expertise' },
-                { icon: '🏆', title: '15+ Years in Consulting', sub: 'Across 40+ Countries' },
-                { icon: '🤖', title: 'AI Architecture Lead', sub: 'Enterprise AI Systems' },
-                { icon: '✈', title: 'Aviation & Automotive', sub: 'Safety-Critical Systems' },
+                { icon: <GraduationCap />, title: 'Doctoral Engineer', sub: 'PhD-Level Expertise' },
+                { icon: <Trophy />, title: '15+ Years in Consulting', sub: 'Across 40+ Countries' },
+                { icon: <Robot />, title: 'AI Architecture Lead', sub: 'Enterprise AI Systems' },
+                { icon: <AirplaneTilt />, title: 'Aviation & Automotive', sub: 'Safety-Critical Systems' },
               ].map((c, i) => (
                 <div className="credential-card" key={i}>
                   <div className="cred-icon">{c.icon}</div>

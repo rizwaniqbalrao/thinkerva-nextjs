@@ -1,3 +1,5 @@
+import { Envelope } from '@phosphor-icons/react/dist/ssr';
+import { CreditCard } from '@phosphor-icons/react/dist/ssr';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import BackToTop from '@/components/BackToTop';
@@ -12,7 +14,7 @@ export default function PrivacyPolicy() {
   return (
     <>
       <Navbar />
-      <main>
+      <main id="main">
         <section className="legal-hero">
           <div className="legal-hero-orb legal-hero-orb--1"></div>
           <div className="legal-hero-orb legal-hero-orb--2"></div>
@@ -104,7 +106,7 @@ export default function PrivacyPolicy() {
                   <h2 className="legal-section-title"><span className="ls-num">05</span> Payment Information &amp; Methods</h2>
                   <p>Thinkerva accepts payments via the following methods:</p>
                   <div className="payment-box">
-                    <div className="payment-box-icon">💳</div>
+                    <div className="payment-box-icon"><CreditCard /></div>
                     <div>
                       <h4>Accepted Payment Methods</h4>
                       <p>We accept payments via <strong>Payoneer</strong> (our primary international payment platform), bank transfer, and other agreed methods. All payment details are communicated securely via email or invoice. We do not store credit card numbers, banking credentials, or Payoneer account details on our website or servers.</p>
@@ -189,11 +191,11 @@ export default function PrivacyPolicy() {
                   <h2 className="legal-section-title"><span className="ls-num">13</span> Contact Us</h2>
                   <p>For any privacy-related questions, requests, or concerns, please contact:</p>
                   <div className="payment-box">
-                    <div className="payment-box-icon">📬</div>
+                    <div className="payment-box-icon"><Envelope /></div>
                     <div>
                       <h4>Thinkerva — Privacy Enquiries</h4>
                       <p><strong>Dr. Naveed Iqbal</strong> · Thinkerva.com<br/>
-                      Email: <a href="mailto:contact@thinkerva.com" style={{ color: 'var(--teal-light)' }}>contact@thinkerva.com</a><br/>
+                      Email: <a href="mailto:contact@thinkerva.com" style={{ color: 'var(--accent-text)' }}>contact@thinkerva.com</a><br/>
                       Response time: Within 30 calendar days</p>
                     </div>
                   </div>

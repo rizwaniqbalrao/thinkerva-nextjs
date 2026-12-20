@@ -1,3 +1,5 @@
+import { Envelope } from '@phosphor-icons/react/dist/ssr';
+import { CreditCard } from '@phosphor-icons/react/dist/ssr';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import BackToTop from '@/components/BackToTop';
@@ -12,7 +14,7 @@ export default function Terms() {
   return (
     <>
       <Navbar />
-      <main>
+      <main id="main">
         <section className="legal-hero">
           <div className="legal-hero-orb legal-hero-orb--1"></div>
           <div className="legal-hero-orb legal-hero-orb--2"></div>
@@ -111,7 +113,7 @@ export default function Terms() {
                 <div className="legal-section" id="payoneer">
                   <h2 className="legal-section-title"><span className="ls-num">06</span> Payoneer &amp; Accepted Payment Methods</h2>
                   <div className="payment-box">
-                    <div className="payment-box-icon">💳</div>
+                    <div className="payment-box-icon"><CreditCard /></div>
                     <div>
                       <h4>We Accept Payoneer</h4>
                       <p>Thinkerva accepts international payments via <strong>Payoneer</strong> as our primary payment platform. Payoneer enables secure, fast global payments in multiple currencies. Payoneer account details will be provided on your invoice.</p>
@@ -185,19 +187,19 @@ export default function Terms() {
 
                 <div className="legal-section" id="privacy-ref">
                   <h2 className="legal-section-title"><span className="ls-num">14</span> Privacy</h2>
-                  <p>The collection and use of personal data is governed by our <Link href="/privacy-policy" style={{ color: 'var(--teal-light)' }}>Privacy Policy</Link>, which is incorporated into these Terms by reference.</p>
+                  <p>The collection and use of personal data is governed by our <Link href="/privacy-policy" style={{ color: 'var(--accent-text)' }}>Privacy Policy</Link>, which is incorporated into these Terms by reference.</p>
                 </div>
 
                 <div className="legal-section" id="contact-us">
                   <h2 className="legal-section-title"><span className="ls-num">15</span> Contact</h2>
                   <p>For questions regarding these Terms and Conditions:</p>
                   <div className="payment-box">
-                    <div className="payment-box-icon">📬</div>
+                    <div className="payment-box-icon"><Envelope /></div>
                     <div>
                       <h4>Thinkerva — Legal &amp; Consulting Enquiries</h4>
                       <p><strong>Dr. Naveed Iqbal</strong> · Thinkerva.com<br/>
-                      Email: <a href="mailto:contact@thinkerva.com" style={{ color: 'var(--teal-light)' }}>contact@thinkerva.com</a><br/>
-                      Website: <a href="https://thinkerva.com" style={{ color: 'var(--teal-light)' }}>thinkerva.com</a></p>
+                      Email: <a href="mailto:contact@thinkerva.com" style={{ color: 'var(--accent-text)' }}>contact@thinkerva.com</a><br/>
+                      Website: <a href="https://thinkerva.com" style={{ color: 'var(--accent-text)' }}>thinkerva.com</a></p>
                     </div>
                   </div>
                 </div>

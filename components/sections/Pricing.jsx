@@ -1,10 +1,11 @@
 'use client';
+import { Bank, Briefcase, CreditCard, RocketLaunch, Timer } from '@phosphor-icons/react/dist/ssr';
 import { useEffect, useRef } from 'react';
 
 const packages = [
   {
     badge: 'Starter', badgeClass: 'pc-badge',
-    icon: '🚀', name: 'Starter Engagement',
+    icon: <RocketLaunch />, name: 'Starter Engagement',
     price: '699', currency: 'USD', period: 'per engagement',
     tagline: 'The perfect launchpad for startups and early-stage projects needing strategic clarity.',
     featured: false, custom: false,
@@ -20,7 +21,7 @@ const packages = [
   },
   {
     badge: 'Most Popular', badgeClass: 'pc-badge pc-badge--gold',
-    icon: '💼', name: 'Professional Engagement',
+    icon: <Briefcase />, name: 'Professional Engagement',
     price: '999', currency: 'USD', period: 'per engagement',
     tagline: 'Full consulting engagement for growing SMEs and enterprises ready to transform.',
     featured: true, custom: false,
@@ -36,7 +37,7 @@ const packages = [
   },
   {
     badge: 'Enterprise', badgeClass: 'pc-badge pc-badge--teal',
-    icon: '🏛', name: 'Custom Enterprise',
+    icon: <Bank />, name: 'Custom Enterprise',
     price: null, currency: null, period: null,
     tagline: 'Fully bespoke multi-phase engagements for governments, large enterprises, and complex projects.',
     featured: false, custom: true,
@@ -93,7 +94,7 @@ export default function Pricing() {
         {/* Hourly Rate Banner */}
         <div className="hourly-banner reveal">
           <div className="hb-left">
-            <span className="hb-icon">⏱</span>
+            <span className="hb-icon"><Timer /></span>
             <div>
               <strong>Hourly Consulting Rate</strong>
               <span>For ad-hoc, overflow, and retainer-based consulting hours</span>
@@ -171,7 +172,7 @@ export default function Pricing() {
             <p>Thinkerva supports global clients with seamless payment options. Payoneer enables fast, secure international payments in your local currency — no hassle, no hidden fees. Invoice details provided upon booking confirmation.</p>
           </div>
           <div className="pbn-badge">
-            <span>💳</span>
+            <span><CreditCard /></span>
             <span>Payoneer</span>
             <span className="pbn-check">✓ Accepted</span>
           </div>

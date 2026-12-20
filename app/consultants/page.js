@@ -1,6 +1,6 @@
 'use client';
+import { AirplaneTilt, Bank, ChartBar, ClipboardText, CreditCard, Globe, GraduationCap, Handshake, Laptop, Money, Robot, Tag } from '@phosphor-icons/react/dist/ssr';
 import { useState } from 'react';
-import CustomCursor from '@/components/CustomCursor';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import BackToTop from '@/components/BackToTop';
@@ -53,9 +53,8 @@ export default function ConsultantsPage() {
 
   return (
     <>
-      <CustomCursor />
       <Navbar />
-      <main>
+      <main id="main">
 
         {/* HERO */}
         <section className="consultant-hero">
@@ -83,11 +82,11 @@ export default function ConsultantsPage() {
               </div>
               <div className="ch-benefits">
                 {[
-                  { icon: '🌐', title: 'Global Client Access', desc: 'Work with governments, Fortune-class enterprises, and funded startups across multiple continents through Thinkerva\'s established network.' },
-                  { icon: '🤝', title: 'Collaborate with Dr. Naveed Iqbal', desc: 'Learn and co-deliver alongside a doctoral engineer with 15+ years of experience in AI, aviation, automotive, and FinTech consulting.' },
-                  { icon: '💰', title: 'Competitive Compensation', desc: 'Revenue-share model on delivered projects. Transparent, fair, and tied to impact — not time-in-seat.' },
-                  { icon: '🏷', title: 'Brand Association', desc: 'Be listed as a Thinkerva Network Consultant — elevating your personal brand with a globally recognised consultancy identity.' },
-                  { icon: '🎓', title: 'Knowledge Exchange', desc: 'Access Thinkerva\'s research, methodology frameworks, and ongoing knowledge-sharing sessions across specialisations.' },
+                  { icon: <Globe />, title: 'Global Client Access', desc: 'Work with governments, Fortune-class enterprises, and funded startups across multiple continents through Thinkerva\'s established network.' },
+                  { icon: <Handshake />, title: 'Collaborate with Dr. Naveed Iqbal', desc: 'Learn and co-deliver alongside a doctoral engineer with 15+ years of experience in AI, aviation, automotive, and FinTech consulting.' },
+                  { icon: <Money />, title: 'Competitive Compensation', desc: 'Revenue-share model on delivered projects. Transparent, fair, and tied to impact — not time-in-seat.' },
+                  { icon: <Tag />, title: 'Brand Association', desc: 'Be listed as a Thinkerva Network Consultant — elevating your personal brand with a globally recognised consultancy identity.' },
+                  { icon: <GraduationCap />, title: 'Knowledge Exchange', desc: 'Access Thinkerva\'s research, methodology frameworks, and ongoing knowledge-sharing sessions across specialisations.' },
                 ].map((b, i) => (
                   <div className="ch-benefit" key={i}>
                     <div className="ch-benefit-icon">{b.icon}</div>
@@ -110,12 +109,12 @@ export default function ConsultantsPage() {
             <p className="section-sub">Thinkerva consultants are experienced professionals with proven track records and deep domain expertise.</p>
             <div className="who-grid">
               {[
-                { icon: '🤖', title: 'AI & Machine Learning', desc: 'Specialists in ML, deep learning, LLMs, computer vision, NLP, and AI systems deployment in production environments.' },
-                { icon: '💻', title: 'Software Architects', desc: 'Senior engineers and architects with experience in enterprise-scale software, cloud-native systems, and distributed architectures.' },
-                { icon: '📊', title: 'Business Strategists', desc: 'Strategy and management consultants with hands-on experience in business transformation, BPR, and organisational change.' },
-                { icon: '✈', title: 'Aviation & Automotive', desc: 'Domain experts in avionics, ADAS, ECU development, safety-critical systems, and embedded solutions for aerospace & automotive sectors.' },
-                { icon: '💳', title: 'FinTech Specialists', desc: 'Professionals in payment systems, digital banking, regulatory compliance, blockchain, and financial technology architecture.' },
-                { icon: '🏛', title: 'Government & Policy', desc: 'Advisors with experience in public sector digital transformation, national-scale technology policy, and e-governance platforms.' },
+                { icon: <Robot />, title: 'AI & Machine Learning', desc: 'Specialists in ML, deep learning, LLMs, computer vision, NLP, and AI systems deployment in production environments.' },
+                { icon: <Laptop />, title: 'Software Architects', desc: 'Senior engineers and architects with experience in enterprise-scale software, cloud-native systems, and distributed architectures.' },
+                { icon: <ChartBar />, title: 'Business Strategists', desc: 'Strategy and management consultants with hands-on experience in business transformation, BPR, and organisational change.' },
+                { icon: <AirplaneTilt />, title: 'Aviation & Automotive', desc: 'Domain experts in avionics, ADAS, ECU development, safety-critical systems, and embedded solutions for aerospace & automotive sectors.' },
+                { icon: <CreditCard />, title: 'FinTech Specialists', desc: 'Professionals in payment systems, digital banking, regulatory compliance, blockchain, and financial technology architecture.' },
+                { icon: <Bank />, title: 'Government & Policy', desc: 'Advisors with experience in public sector digital transformation, national-scale technology policy, and e-governance platforms.' },
               ].map((w, i) => (
                 <div className="who-card" key={i}>
                   <span className="who-icon">{w.icon}</span>
@@ -151,7 +150,7 @@ export default function ConsultantsPage() {
               </div>
 
               <div className="apply-form-wrap">
-                <div className="apply-form-title"><span>📋</span> Consultant Application Form</div>
+                <div className="apply-form-title"><span><ClipboardText /></span> Consultant Application Form</div>
                 {status === 'success' ? (
                   <div className="form-success">
                     <div className="success-icon">✓</div>

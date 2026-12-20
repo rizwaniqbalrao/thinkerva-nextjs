@@ -1,4 +1,5 @@
 'use client';
+import { Envelope, Globe, GlobeHemisphereWest, Phone, Timer } from '@phosphor-icons/react/dist/ssr';
 import { useEffect, useRef, useState } from 'react';
 
 export default function Contact() {
@@ -72,35 +73,35 @@ export default function Contact() {
             </p>
             <div className="contact-details reveal">
               <div className="contact-detail">
-                <span className="cd-icon">📧</span>
+                <span className="cd-icon"><Envelope /></span>
                 <div className="cd-text">
                   <span className="cd-label">Email</span>
                   <a href="mailto:contact@thinkerva.com" className="cd-value">contact@thinkerva.com</a>
                 </div>
               </div>
               <div className="contact-detail">
-                <span className="cd-icon">📞</span>
+                <span className="cd-icon"><Phone /></span>
                 <div className="cd-text">
                   <span className="cd-label">Phone / WhatsApp</span>
                   <a href="tel:+923218570824" className="cd-value">+92 321 857 0824</a>
                 </div>
               </div>
               <div className="contact-detail">
-                <span className="cd-icon">🌐</span>
+                <span className="cd-icon"><Globe /></span>
                 <div className="cd-text">
                   <span className="cd-label">Website</span>
                   <span className="cd-value">www.thinkerva.com</span>
                 </div>
               </div>
               <div className="contact-detail">
-                <span className="cd-icon">⏱</span>
+                <span className="cd-icon"><Timer /></span>
                 <div className="cd-text">
                   <span className="cd-label">Response Time</span>
                   <span className="cd-value">Within 24 business hours</span>
                 </div>
               </div>
               <div className="contact-detail">
-                <span className="cd-icon">🌍</span>
+                <span className="cd-icon"><GlobeHemisphereWest /></span>
                 <div className="cd-text">
                   <span className="cd-label">Available</span>
                   <span className="cd-value">Global Clients Welcome</span>
